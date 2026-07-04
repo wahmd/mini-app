@@ -1,0 +1,13 @@
+{
+  "name": "mini-app",
+  "version": "1.0.0",
+  "description": "Tiny Express server for a GitOps learning pipeline",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
